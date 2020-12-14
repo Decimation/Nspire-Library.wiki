@@ -1,4 +1,4 @@
-# Part function
+# Part Function
 
 `part` is an undocumented function which is extremely useful for parsing and extracting expressions.
 
@@ -7,9 +7,23 @@
 `part(expr, n)` returns the `n`-th term from `expr`.
 
 
-Some threads about this function: [Thread 1](https://www.reddit.com/r/nspire/comments/ihoug1/parseable_solve_function_for_tinspire_cx_cas_cx/), 
-[Thread 2](https://www.reddit.com/r/nspire/comments/chtv5l/secret_part_function_and_more_hidden_functions/)
+Threads about this function: 
 
+* [Thread 1](https://www.reddit.com/r/nspire/comments/ihoug1/parseable_solve_function_for_tinspire_cx_cas_cx/)
+* [Thread 2](https://www.reddit.com/r/nspire/comments/chtv5l/secret_part_function_and_more_hidden_functions/)
+
+# Program Design
+
+There are 2 possible program "types" on Nspire: programs and functions. There are considerable differences (which you can read about in official
+documentation), but the biggest pitfall to using programs instead of functions is that you cannot return values. It's possible to work around this by simply storing the desired return value in a global variable.
+
+Program/Function reference:
+
+* [Reference 1](https://education.ti.com/html/webhelp/nspire/4.2/NAVNC/TI-NspireNavigatorNCHelp_EN/Content/M_Calculator/CA_Creating_UserDef_FunctsPrgms.htm)
+
+* [Reference 2](https://education.ti.com/html/webhelp/nspire/4.2/NAVHH/TI-NspireNavigatorHelp_EN/Content/M_Programming/PR_Getting_Started_ProgramEditor.htm)
+
+* [Reference 3](https://education.ti.com/html/webhelp/nspire/4.2/NAVHH/TI-NspireNavigatorHelp_EN/Content/M_Programming/PR_Differences_Between_Funcs_and_Prgms.htm)
 
 ***
 
