@@ -6,6 +6,8 @@
 
 `part(expr, n)` returns the `n`-th term from `expr`.
 
+`part(expr, 0)` returns the operator term from `expr`.
+
 
 Threads about this function: 
 
