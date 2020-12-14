@@ -15,6 +15,26 @@ Threads about this function:
 * [Thread 2](https://www.reddit.com/r/nspire/comments/chtv5l/secret_part_function_and_more_hidden_functions/)
 * [Thread 3](https://www.cemetech.net/forum/viewtopic.php?p=280321)
 
+# Type System
+
+`getType(var)` can determine variable type.
+
+| Name  	| Type 		        |
+| ------------- | --------------------- |
+| "DATA"        | data variable  	|
+| "EXPR"        | symbolic expression  	|
+| "FUNC"  	| function 		|
+| "LIST"  	| list			|
+| "MAT"  	| matrix		|
+| "NONE"  	| undefined variable 	|
+| "NUM"  	| number		|
+| "OTH"  	| unknown type 		|
+| "PIC"  	| picture		|
+| "PRGM"  	| program		|
+| "STR"  	| string		|
+| "TEXT"  	| text file		|
+
+
 # Program Design
 
 There are 2 possible program "types" on Nspire: programs and functions. There are considerable differences (which you can read about in official
