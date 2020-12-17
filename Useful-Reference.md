@@ -60,5 +60,3 @@ Program/Function reference:
 ### Convert expression to function
 
 `f(x):=expr(string(fn))`
-
-`expr("f(x):="&string(fn))`
