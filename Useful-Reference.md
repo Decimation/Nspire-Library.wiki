@@ -38,7 +38,18 @@ Threads about this function:
 # Program Design
 
 There are 2 possible program "types" on Nspire: programs and functions. There are considerable differences (which you can read about in official
-documentation), but the biggest pitfall to using programs instead of functions is that you cannot return values. It's possible to work around this by simply storing the desired return value in a global variable.
+documentation), but the biggest pitfall to using programs instead of functions is that you cannot return values. 
+
+It's possible to work around this:
+
+1. Store the desired return value in a global variable.
+
+   `out:=value`
+
+2. Another approach is adding a parameter which is a string of a variable name, then storing the return value in the variable.
+
+   `#out:=value`
+
 
 Program/Function reference:
 
