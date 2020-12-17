@@ -55,6 +55,7 @@ Program/Function reference:
 * `expr(str)`
 * `#(str of var name)`
 
+
 ***
 
 # Useful snippets
@@ -67,3 +68,5 @@ Program/Function reference:
 ### Convert expression to function
 
 `expr("f(x):="&string(fn))`
+
+`#fn(x)`
