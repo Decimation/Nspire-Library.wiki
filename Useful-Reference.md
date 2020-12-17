@@ -50,6 +50,13 @@ Program/Function reference:
 
 ***
 
+# General functions & operators
+
+* `expr(str)`
+* `#(str of var name)`
+
+***
+
 # Useful snippets
 
 ### Add element to array/list/matrix
@@ -59,4 +66,4 @@ Program/Function reference:
 
 ### Convert expression to function
 
-`f(x):=expr(string(fn))`
+`expr("f(x):="&string(fn))`
