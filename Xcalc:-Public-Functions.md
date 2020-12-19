@@ -3,7 +3,7 @@
 
 ### **def(expr)**
 
-* _Definition:_ Domain of *expr*
+* _Description:_ Domain of *expr*
 
 * _Type:_ `Program`
 
@@ -12,7 +12,7 @@
 
 ### **def_info(expr, print)**
 
-* _Definition:_ Domain analysis of *expr* and derivative of *expr*. Displays info if *print* is `true`
+* _Description:_ Domain analysis of *expr* and derivative of *expr*. Displays info if *print* is `true`
 
 * _Type:_ `Program`
 
@@ -21,20 +21,31 @@
 
 ### **def_print(expr)**
 
-* _Definition:_ Same as **def(expr)** but prints out <ins>def_val</ins> and <ins>def_val_raw</ins> 
+* _Description:_ Same as **def(expr)** but prints out <ins>def_val</ins> and <ins>def_val_raw</ins> 
 
 * _Type:_ `Program`
 
+
 ### **range(function)**
 
-* _Definition:_ Range of *function*
+* _Description:_ Range of *function*
 
 * _Type:_ `Function`
 
 
 ### **fn_info(function)**
 
-* Analysis of *function*
+* _Description:_ Analysis of *function*
+
+* _Type:_ `Program`
+
+* _Output:_ Displays the following:
+  * Domain
+  * Min and max
+  * Intercepts (x and y)
+  * Parity
+  * Asymptotes (horizontal and vertical)
+
 
 
 ### **inverse(function)**
@@ -44,9 +55,16 @@
 
 ### **rational_fn(num, den)**
 
-* Rational function analysis 
+* _Description:_ Rational function analysis (where P is *num* and Q is *den*)
 
-* (where P is *num* and Q is *den*)
+* _Type:_ `Program`
+
+* _Output:_ Displays the following:
+  * Domain
+  * Factors of *num* and *den*
+  * Holes
+  * Intercepts (x and y)
+  * Asymptotes (horizontal, vertical, slant)
 
 
 ### **crit_points(function)**
