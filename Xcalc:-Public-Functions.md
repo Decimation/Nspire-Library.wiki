@@ -21,12 +21,15 @@
 
 ### **def_print(expr)**
 
-* Same as **def(expr)** but prints out <ins>def_val</ins> and <ins>def_val_raw</ins> 
+* _Definition:_ Same as **def(expr)** but prints out <ins>def_val</ins> and <ins>def_val_raw</ins> 
 
+* _Type:_ `Program`
 
 ### **range(function)**
 
-* Range of *function*
+* _Definition:_ Range of *function*
+
+* _Type:_ `Function`
 
 
 ### **fn_info(function)**
