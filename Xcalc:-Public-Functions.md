@@ -101,8 +101,7 @@
 
 * Synthetic division of *poly* by *div*
 
-* Returns a list of the coefficients with the last element
-* the remainder
+* Returns a list of the coefficients with the last element the remainder
 
 
 ### **bernoulli(m)**
