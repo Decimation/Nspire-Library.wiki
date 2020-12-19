@@ -86,7 +86,14 @@ the remainder
 
 ### **bernoulli(m)**
 
-Returns Bernoulli number *m* (for *m*>0)
+Returns Bernoulli number (`+`) *m* (for *m*>0)
+
+
+### **bernoulli_n(m)**
+
+Returns Bernoulli number (`-`) *m* (for *m*>0)
+
+
 
 <h2>Utility Functions</h2>
 
