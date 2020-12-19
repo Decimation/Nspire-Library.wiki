@@ -3,29 +3,30 @@
 
 ### **str_contains(str, find)**
 
-String contains function
+* String contains function
 
-Determines whether *str* contains substring *find*
+* Determines whether *str* contains substring *find*
 
 
 ### **str_list(str)**
 
-Converts *str* to a list
+* Converts *str* to a list
 
-Stores result in global variable <ins>szlist_val</ins>
+* Stores result in global variable <ins>szlist_val</ins>
 
 
 ### **list_str(list)**
 
-Converts *list* to a string
+* Converts *list* to a string
 
-Stores result in global variable <ins>rgstr_val</ins>
+* Stores result in global variable <ins>rgstr_val</ins>
 
 
 ### **char_at(str, i)**
-Returns the char (as string) at *i* in *str*
+
+* Returns the char (as string) at *i* in *str*
 
 
 ### **parse_fn(function)**
 
-Stores *function* into f(x)
+* Stores *function* into f(x)
