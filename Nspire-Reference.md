@@ -20,8 +20,14 @@ Threads about this function:
 
 ## Other
 
-`left` and `right` can also be used.
+`left` and `right` can also be used under specific circumstances.
 
+
+Examples:
+
+`left(x=1)` returns `x`
+
+`right(x=1)` returns `1`
 
 # Type System
 
