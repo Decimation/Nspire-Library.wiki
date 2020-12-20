@@ -17,6 +17,9 @@ Threads about this function:
 * [Thread 2](https://www.reddit.com/r/nspire/comments/chtv5l/secret_part_function_and_more_hidden_functions/)
 * [Thread 3](https://www.cemetech.net/forum/viewtopic.php?p=280321)
 
+## eval_expr (Python)
+
+See [eval_expr](https://github.com/TI-Planet/eval_expr) Python utility
 
 ## Other
 
