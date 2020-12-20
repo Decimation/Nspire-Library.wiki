@@ -1,4 +1,6 @@
-# Part Function
+# Expression Parsing & Part Function
+
+## Part
 
 `part` is an undocumented function which is extremely useful for parsing and extracting expressions.
 
@@ -14,6 +16,12 @@ Threads about this function:
 * [Thread 1](https://www.reddit.com/r/nspire/comments/ihoug1/parseable_solve_function_for_tinspire_cx_cas_cx/)
 * [Thread 2](https://www.reddit.com/r/nspire/comments/chtv5l/secret_part_function_and_more_hidden_functions/)
 * [Thread 3](https://www.cemetech.net/forum/viewtopic.php?p=280321)
+
+
+## Other
+
+`left` and `right` can also be used.
+
 
 # Type System
 
