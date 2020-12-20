@@ -59,7 +59,9 @@
 
 ### **inverse(function)**
 
-* Inverse function of *function*
+* _Description:_ Inverse function of *function*
+
+* _Type:_ `Function`
 
 
 ### **rational_fn(num, den)**
@@ -96,14 +98,18 @@
 
 ### **parity(function)**
 
-* Parity of function with name *function*
+* _Description:_ Parity of function with name *function*
 
-* Returns even/odd/neither
+* _Type:_ `Function`
+
+* _Output:_ Returns even/odd/neither
 
 
 ### **antiderivative(function, variable)**
 
-* Antiderivative of *function* with respect to *variable*
+* _Description:_ Antiderivative of *function* with respect to *variable*
+
+* _Type:_ `Function`
 
 
 ### **syndiv(poly, div)**
