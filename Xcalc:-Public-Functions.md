@@ -26,6 +26,15 @@
 * _Type:_ `Program`
 
 
+### **def2(expr, var)**
+
+* _Description:_ Domain of *expr* with variable *var*
+
+* _Type:_ `Function`
+
+* _Output:_ Returns list of values where *expr* is undefined
+
+
 ### **range(function)**
 
 * _Description:_ Range of *function*
@@ -85,11 +94,11 @@
 * Displays domain of f''(x)
 
 
-### **parity(function, out_value)**
+### **parity(function)**
 
-* Parity of *function* (even/odd/neither)
+* Parity of function with name *function*
 
-* Stores result in variable with name *out_value*
+* Returns even/odd/neither
 
 
 ### **antiderivative(function, variable)**
