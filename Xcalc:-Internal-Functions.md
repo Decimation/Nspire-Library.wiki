@@ -7,7 +7,7 @@
 * _Type:_ `Function`
 
 
-### **add_item(list, element)**
+### **ls_add(list, element)**
 
 * Adds element to *list* and returns the modified *list*
 
