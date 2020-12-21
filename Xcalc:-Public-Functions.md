@@ -109,16 +109,21 @@
 ### **syndiv(poly, div)**
 
 * Synthetic division of *poly* by *div*
+* _Type:_ `Function`
 
 * Returns a list of the coefficients with the last element the remainder
 
 
 ### **bernoulli(m)**
 
+* _Type:_ `Function`
+
 * Returns Bernoulli number (`+`) *m* (for *m*>0)
 
 
 ### **bernoulli_n(m)**
+
+* _Type:_ `Function`
 
 * Returns Bernoulli number (`-`) *m* (for *m*>0)
 
