@@ -14,7 +14,7 @@
 
 * Removes all imaginary/complex values of *list*
 
-* Stores result in global variable <ins>filter_val</ins>
+* Returns filtered list
 
 
 ### **safe_bool(value)**
