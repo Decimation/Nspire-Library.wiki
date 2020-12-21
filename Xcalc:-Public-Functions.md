@@ -5,9 +5,9 @@
 
 * _Description:_ Domain of *expr*
 
-* _Type:_ `Program`
+* _Type:_ `Function`
 
-* _Output:_ Stores result in global variable <ins>def_val</ins>, and full result in global variable <ins>def_val_raw</ins>
+* _Output:_ Returns list with 2 forms of the domain
 
 
 ### **def_info(expr, print)**
@@ -18,12 +18,6 @@
 
 * _Output:_ Stores whether the domains are equal in global variable <ins>def_match</ins>
 
-
-### **def_print(expr)**
-
-* _Description:_ Same as **def(expr)** but prints out <ins>def_val</ins> and <ins>def_val_raw</ins> 
-
-* _Type:_ `Program`
 
 
 ### **def2(expr, var)**
