@@ -28,7 +28,7 @@
 * Stores result in global variable <ins>rgstr_val</ins>
 
 
-### **char_at(str, i)**
+### **str_char_at(str, i)**
 
 * _Type:_ `Function`
 
