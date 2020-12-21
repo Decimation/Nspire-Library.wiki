@@ -5,6 +5,8 @@
 
 * String contains function
 
+* _Type:_ `Function`
+
 * Determines whether *str* contains substring *find*
 
 
@@ -12,21 +14,29 @@
 
 * Converts *str* to a list
 
-* Stores result in global variable <ins>szlist_val</ins>
+* _Type:_ `Function`
+
+* Returns *str* as a list
 
 
-### **list_str(list)**
+### **ls_str(list)**
 
 * Converts *list* to a string
+
+* _Type:_ `Function`
 
 * Stores result in global variable <ins>rgstr_val</ins>
 
 
 ### **char_at(str, i)**
 
+* _Type:_ `Function`
+
 * Returns the char (as string) at *i* in *str*
 
 
 ### **parse_fn(function)**
+
+* _Type:_ `Program`
 
 * Stores *function* into f(x)
