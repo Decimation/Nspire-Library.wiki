@@ -1,12 +1,5 @@
 <h2>Internal Functions</h2>
 
-### **get_undef(expr)**
-
-* Parses the values where x is undefined from the expression (WIP)
-
-* _Type:_ `Function`
-
-
 ### **ls_add(list, element)**
 
 * Adds element to *list* and returns the modified *list*
