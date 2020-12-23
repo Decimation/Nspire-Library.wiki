@@ -23,14 +23,17 @@ See [eval_expr](https://github.com/TI-Planet/eval_expr) Python utility
 
 ## Other
 
-`left` and `right` can also be used under specific circumstances.
+* `left` and `right` can also be used under specific circumstances.
+
+  Examples:
+
+  * `left(x=1)` returns `x`
+
+  * `right(x=1)` returns `1`
+
+* `exp▶List(Expr, Var)`
 
 
-Examples:
-
-`left(x=1)` returns `x`
-
-`right(x=1)` returns `1`
 
 # Type System
 
