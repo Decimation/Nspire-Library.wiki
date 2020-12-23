@@ -25,7 +25,11 @@
 
 * _Type:_ `Function`
 
-* Stores result in global variable <ins>rgstr_val</ins>
+### **ls_contains(list, value)**
+
+* Returns the index of *val* in *list*; `0` otherwise
+
+* _Type:_ `Function`
 
 
 ### **str_char_at(str, i)**
