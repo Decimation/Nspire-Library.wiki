@@ -22,7 +22,7 @@
 
 ### **def2(expr, var)**
 
-* _Description:_ Domain of *expr* with variable *var*. 
+* _Description:_ Domain of *expr* with variable *var* (`def2` determines undefined points in the domain) 
 
 * _Type:_ `Function`
 
