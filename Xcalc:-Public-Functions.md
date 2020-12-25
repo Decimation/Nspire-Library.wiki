@@ -74,11 +74,25 @@
 
 ### **crit_points(function)**
 
-* Critical points of *function*
+* _Description:_ Critical points of function with name *function*
 
-* Displays f'(x) and roots of f'(x)
+* _Type:_ `Function`
 
-* Displays 2 domains of f(x) and f'(x)
+* _Output:_ Returns list of critical points
+
+
+### **crit_points2(function)**
+
+* _Description:_ Critical points of function (with more details)
+
+* _Type:_ `Program`
+
+
+### **intervals(function, var, domain)**
+
+* _Description:_ Intervals of *function* (with critical points)
+
+* _Type:_ `Program`
 
 
 ### **inflect_points(function)**
