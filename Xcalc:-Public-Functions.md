@@ -3,7 +3,7 @@
 
 ### **def(expr)**
 
-* _Description:_ Domain of *expr*
+* _Description:_ Domain of *expr* (improved version of `domain` function)
 
 * _Type:_ `Function`
 
@@ -22,7 +22,7 @@
 
 ### **def2(expr, var)**
 
-* _Description:_ Domain of *expr* with variable *var*
+* _Description:_ Domain of *expr* with variable *var*. 
 
 * _Type:_ `Function`
 
