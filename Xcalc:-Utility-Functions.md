@@ -10,6 +10,13 @@
 * Determines whether *str* contains substring *find*
 
 
+### **str_char_at(str, i)**
+
+* _Type:_ `Function`
+
+* Returns the char (as string) at *i* in *str*
+
+
 ### **str_list(str)**
 
 * Converts *str* to a list
@@ -17,6 +24,13 @@
 * _Type:_ `Function`
 
 * Returns *str* as a list
+
+
+### **ls_add(list, element)**
+
+* Adds element to *list* and returns the modified *list*
+
+* _Type:_ `Function`
 
 
 ### **ls_str(list)**
@@ -30,13 +44,6 @@
 * Returns the index of *val* in *list*; `0` otherwise
 
 * _Type:_ `Function`
-
-
-### **str_char_at(str, i)**
-
-* _Type:_ `Function`
-
-* Returns the char (as string) at *i* in *str*
 
 
 ### **parse_fn(function)**
