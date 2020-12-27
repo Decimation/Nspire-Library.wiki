@@ -7,7 +7,7 @@
 * _Type:_ `Function`
 
 
-### **filter_imag(list)**
+### **ls_filter_imag(list)**
 
 * Removes all imaginary/complex values of *list*
 
