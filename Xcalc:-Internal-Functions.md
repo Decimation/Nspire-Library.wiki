@@ -1,12 +1,5 @@
 <h2>Internal Functions</h2>
 
-### **ls_add(list, element)**
-
-* Adds element to *list* and returns the modified *list*
-
-* _Type:_ `Function`
-
-
 ### **ls_filter_imag(list)**
 
 * Removes all imaginary/complex values of *list*
