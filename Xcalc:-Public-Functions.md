@@ -44,11 +44,22 @@
 
 * _Output:_ Displays the following:
   * Domain
-  * Min and max
+  * Min and max (global)
   * Intercepts (x and y)
   * Parity
   * Asymptotes (horizontal and vertical)
 
+
+### **fn_info2(function, interval)**
+
+* _Description:_ Analysis of *function* on closed interval *interval* (closed interval method)
+
+* _Type:_ `Program`
+
+* _Output:_ Displays the following:
+  * Min and max (local/absolute)
+  * Critical points
+  * Intervals of increase/decrease
 
 
 ### **inverse(function)**
@@ -90,7 +101,7 @@
 
 ### **intervals(function, var, domain)**
 
-* _Description:_ Intervals of *function* (with critical points)
+* _Description:_ Intervals of increase/decrease for *function* (with critical points)
 
 * _Type:_ `Program`
 
