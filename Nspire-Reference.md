@@ -94,6 +94,10 @@ Program/Function reference:
 
 # Useful snippets
 
+### Trig function restriction
+
+`0≤x≤2π`
+
 ### Add element to array/list/matrix
 
 `rg:=augment(rg, {element})`
