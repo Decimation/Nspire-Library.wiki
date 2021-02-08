@@ -153,6 +153,10 @@
 * Returns Bernoulli number (`-`) *m* (for *m*>0)
 
 
+### **deriv(expr)**
 
+* _Description:_ Derivative of *expr* according to the limit definition of a derivative
+
+* _Type:_ `Program`
 
 
