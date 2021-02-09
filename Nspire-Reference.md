@@ -30,10 +30,10 @@ Threads about this function:
 
 * `exp▶List(Expr, Var)`
 
-* Xcalc functions: `struct`, `struct2`, `struct_alt`, `unpack`
-
 ## See also
 
+* [[Xcalc: Internal Functions|Xcalc:-Internal-Functions]]
+* [[Xcalc: Internal Functions (Expressions)|Xcalc:-Internal-Functions#Expressions]]
 * [eval_expr](https://github.com/TI-Planet/eval_expr) (Python utility)
 * [Misc thread 1](https://tiplanet.org/forum/viewtopic.php?f=18&t=17772)
 * [Structure of expression](https://tiplanet.org/forum/viewtopic.php?f=18&t=13190&start=30)
