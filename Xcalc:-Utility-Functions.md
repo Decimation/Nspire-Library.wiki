@@ -1,7 +1,6 @@
-<h2>Utility Functions</h2>
+# Utility Functions
 
-<details><summary>String</summary>
-<p>
+# String
 
 ### **str_contains(str, find)**
 
@@ -27,11 +26,10 @@
 
 * Returns *str* as a list
 
-</p>
-</details>
 
-<details><summary>List</summary>
-<p>
+
+# List
+
 
 ### **ls_add(list, element)**
 
@@ -52,11 +50,10 @@
 
 * _Type:_ `Function`
 
-</p>
-</details>
 
-<details><summary>Other</summary>
-<p>
+
+# Other
+
 
 ### **parse_fn(function)**
 
@@ -69,6 +66,3 @@
 * _Type:_ `Program`
 
 * Stores *function* into function variable with name *name* and variable *var*
-
-</p>
-</details>
