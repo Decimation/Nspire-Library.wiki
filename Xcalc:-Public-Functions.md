@@ -1,5 +1,7 @@
 <h2>Public Functions</h2>
 
+<details><summary>Domain</summary>
+<p>
 
 ### **def(expr)**
 
@@ -35,6 +37,11 @@
 
 * _Type:_ `Function`
 
+</p>
+</details>
+
+<details><summary>Function info</summary>
+<p>
 
 ### **fn_info(function)**
 
@@ -131,13 +138,18 @@
 * _Type:_ `Function`
 
 
-### **syndiv(poly, div)**
+### **deriv(expr)**
 
-* Synthetic division of *poly* by *div*
-* _Type:_ `Function`
+* _Description:_ Derivative of *expr* according to the limit definition of a derivative
 
-* Returns a list of the coefficients with the last element the remainder
+* _Type:_ `Program`
 
+</p>
+</details>
+
+
+<details><summary>Special numbers</summary>
+<p>
 
 ### **bernoulli(m)**
 
@@ -152,11 +164,20 @@
 
 * Returns Bernoulli number (`-`) *m* (for *m*>0)
 
+</p>
+</details>
 
-### **deriv(expr)**
 
-* _Description:_ Derivative of *expr* according to the limit definition of a derivative
+<details><summary>Other</summary>
+<p>
 
-* _Type:_ `Program`
+### **syndiv(poly, div)**
 
+* Synthetic division of *poly* by *div*
+* _Type:_ `Function`
+
+* Returns a list of the coefficients with the last element the remainder
+
+</p>
+</details>
 
