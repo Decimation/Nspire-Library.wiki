@@ -1,7 +1,6 @@
-<h2>Public Functions</h2>
+# Public Functions
 
-<details><summary>Domain</summary>
-<p>
+# Domain
 
 ### **def(expr)**
 
@@ -37,11 +36,10 @@
 
 * _Type:_ `Function`
 
-</p>
-</details>
 
-<details><summary>Function info</summary>
-<p>
+
+# Function info
+
 
 ### **fn_info(function)**
 
@@ -144,12 +142,10 @@
 
 * _Type:_ `Program`
 
-</p>
-</details>
 
 
-<details><summary>Special numbers</summary>
-<p>
+# Special numbers
+
 
 ### **bernoulli(m)**
 
@@ -164,12 +160,9 @@
 
 * Returns Bernoulli number (`-`) *m* (for *m*>0)
 
-</p>
-</details>
 
+# Other
 
-<details><summary>Other</summary>
-<p>
 
 ### **syndiv(poly, div)**
 
@@ -178,6 +171,4 @@
 
 * Returns a list of the coefficients with the last element the remainder
 
-</p>
-</details>
 
