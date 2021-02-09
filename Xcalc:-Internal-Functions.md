@@ -1,7 +1,7 @@
-<h2>Internal Functions</h2>
+# Internal Functions
 
-<details><summary>Expressions</summary>
-<p>
+# Expressions
+
 
 ### **struct(ex)**
 
@@ -35,13 +35,10 @@
 
 * Returns reassembled original expression
 
-</p>
-</details>
 
 
+# Other
 
-<details><summary>Other</summary>
-<p>
 
 ### **ls_filter_imag(list)**
 
@@ -59,6 +56,3 @@
 * _Type:_ `Function`
 
 * Otherwise it returns *value*
-
-</p>
-</details>
