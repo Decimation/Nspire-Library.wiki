@@ -129,7 +129,7 @@
 
 ### **syndiv(poly, div)**
 
-* _Description:_Synthetic division of *poly* by *div*
+* _Description:_ Synthetic division of *poly* by *div*
 
 * _Type:_ `Function`
 
