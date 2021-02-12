@@ -133,6 +133,6 @@
 
 * _Type:_ `Function`
 
-* Returns a list of the coefficients with the last element the remainder
+* _Output:_ Returns a list of the coefficients with the last element the remainder
 
 
