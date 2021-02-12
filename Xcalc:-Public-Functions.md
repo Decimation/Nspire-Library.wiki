@@ -11,13 +11,13 @@
 * _Output:_ Returns list with 2 forms of the domain
 
 
-### **def_info(expr, print)**
+### **def_info(expr)**
 
-* _Description:_ Domain analysis of *expr* and derivative of *expr*. Displays info if *print* is `true`
+* _Description:_ Domain analysis of *expr* and derivative of *expr*
 
-* _Type:_ `Program`
+* _Type:_ `Function`
 
-* _Output:_ Stores whether the domains are equal in global variable <ins>def_match</ins>
+* _Output:_ Returns whether the domains are equal
 
 
 
