@@ -40,7 +40,7 @@
 # Other
 
 
-### **ls_filter_imag(list)**
+### **ls_remi(list)**
 
 * Removes all imaginary/complex values of *list*
 
