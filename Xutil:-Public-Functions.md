@@ -25,3 +25,18 @@
 * _Type:_ `Function`
 
 * Returns *str* as a list
+
+
+# List
+
+### **ls_str(list)**
+
+* Converts *list* to a string
+
+* _Type:_ `Function`
+
+### **ls_unique(list)**
+
+* Unique elements of *list*
+
+* _Type:_ `Function`
