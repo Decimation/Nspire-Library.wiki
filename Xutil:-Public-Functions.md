@@ -29,6 +29,21 @@
 
 # List
 
+### **ls_add(list, element)**
+
+* Adds element to *list* and returns the modified *list*
+
+* _Type:_ `Function`
+
+
+
+
+### **ls_contains(list, value)**
+
+* Returns the index of *val* in *list*; `0` otherwise
+
+* _Type:_ `Function`
+
 ### **ls_str(list)**
 
 * Converts *list* to a string
