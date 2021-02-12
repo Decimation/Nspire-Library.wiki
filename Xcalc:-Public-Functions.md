@@ -55,17 +55,6 @@
   * Asymptotes (horizontal and vertical)
 
 
-### **fn_info2(function, interval)**
-
-* _Description:_ Analysis of *function* on closed interval *interval* (closed interval method)
-
-* _Type:_ `Program`
-
-* _Output:_ Displays the following:
-  * Min and max (local/absolute)
-  * Critical points
-  * Intervals of increase/decrease
-
 
 ### **inverse(function)**
 
@@ -129,7 +118,7 @@
 * _Output:_ Returns even/odd/neither
 
 
-### **antiderivative(function, variable)**
+### **antideriv(function, variable)**
 
 * _Description:_ Antiderivative of *function* with respect to *variable*
 
