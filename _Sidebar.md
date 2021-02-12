@@ -4,4 +4,5 @@
   * [Utility Functions](https://github.com/Decimation/Nspire-Library/wiki/Xcalc:-Utility-Functions)
   * [Internal Functions](https://github.com/Decimation/Nspire-Library/wiki/Xcalc:-Internal-Functions)
 * [Xspire](https://github.com/Decimation/Nspire-Library/wiki/Xspire-Home)
+  * [Public Functions](https://github.com/Decimation/Nspire-Library/wiki/Xspire:-Public-Functions)
 * [Nspire Reference](https://github.com/Decimation/Nspire-Library/wiki/Nspire-Reference)
