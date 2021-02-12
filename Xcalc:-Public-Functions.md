@@ -11,7 +11,7 @@
 * _Output:_ Returns list with 2 forms of the domain
 
 
-### **def_info(expr)**
+### **def_eq(expr)**
 
 * _Description:_ Domain analysis of *expr* and derivative of *expr*
 
