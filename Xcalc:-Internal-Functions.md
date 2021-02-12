@@ -49,7 +49,7 @@
 * Returns filtered list
 
 
-### **safe_bool(value)**
+### **z_safe_bool(value)**
 
 * Returns `false` if *value* is not a boolean
 
