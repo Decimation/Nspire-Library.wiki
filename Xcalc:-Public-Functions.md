@@ -77,16 +77,8 @@
   * Asymptotes (horizontal, vertical, slant)
 
 
+
 ### **crit_points(function)**
-
-* _Description:_ Critical points of function with name *function*
-
-* _Type:_ `Function`
-
-* _Output:_ Returns list of critical points
-
-
-### **crit_points2(function)**
 
 * _Description:_ Critical points of function (with more details)
 
@@ -137,7 +129,8 @@
 
 ### **syndiv(poly, div)**
 
-* Synthetic division of *poly* by *div*
+* _Description:_Synthetic division of *poly* by *div*
+
 * _Type:_ `Function`
 
 * Returns a list of the coefficients with the last element the remainder
