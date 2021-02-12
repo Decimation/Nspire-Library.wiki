@@ -29,7 +29,7 @@
 
 ### **unpack(list)**
 
-* Reassembles a list of expressions returned by one of the aforementioned **struct** functions
+* Reassembles a list of expressions returned by one of the aforementioned `struct` functions
 
 * _Type:_ `Function`
 
